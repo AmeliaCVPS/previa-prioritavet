@@ -1,197 +1,342 @@
 <!doctype html>
-<html lang="pt-BR" class="ac">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a2417">
 <title>Prioritá Vet | Veterinária e banho e tosa em Porto Alegre</title>
 <meta name="description" content="Consultório veterinário e estética animal no Moinhos de Vento e no Jardim Botânico, em Porto Alegre. Nota 4,9 no Google. Atendimento só com hora marcada: agende pelo WhatsApp.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-<style>
-:root{--cor:#17a05a;--cor2:#0f7c44;--clara:#cfe9da;--clara2:#e7f6ee;--escuro:#123524;--cinza:#5d6b63;--linha:#dfe9e3;--fundo:#f7faf8;--destaque:#ffd23f;--sobreDestaque:#123524;--sobreCor:#fff;--sombra:rgba(23,160,90,.28);--heroBg:#17a05a;--heroTxt:#fff;--padrao:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23fff'%3E%3Cellipse cx='30' cy='40' rx='9' ry='11'/%3E%3Cellipse cx='50' cy='30' rx='8' ry='10'/%3E%3Cellipse cx='68' cy='38' rx='8' ry='10'/%3E%3Cellipse cx='78' cy='56' rx='7' ry='9'/%3E%3Cpath d='M52 50c14 0 26 16 22 26-3 8-14 4-22 4s-19 4-22-4c-4-10 8-26 22-26z'/%3E%3C/g%3E%3C/svg%3E");--padraoOp:.12;--headBg:rgba(255,255,255,.92);--headTxt:#0f7c44;--logoBg:#fff;--fotoBg:linear-gradient(160deg,#d9efe2,#b7e0c8);--ft:Oswald;--fl:Oswald;--fb:Nunito;--ftPeso:700;--ftCaixa:uppercase;--emEstilo:normal;--h1Max:4.4rem;--logoTam:1.25rem;--logoEsp:.04em;--raioBtn:999px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--fb),system-ui,sans-serif;background:var(--fundo);color:var(--escuro);line-height:1.6}
+<link rel="icon" href="img/logo.webp">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Fraunces:ital,wght@1,600;1,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/heroi.webp">
+<style>:root{--raio:99px;--ftEsp:.01em;--logoEsp:.06em;--logoTam:1.05rem;--caixa:uppercase;--emEstilo:italic;--emPeso:700;--ftPeso:700;--h1Max:5.8rem;--cor:#17a05a;--cor2:#0f7c44;--clara:#e3f5ea;--escuro:#0a2417;--tinta:#10291c;--fundo:#f4f9f5;--linha:#dcebe1;--mut:#b9d6c4;--mut2:#56685d;--acento:#ffd23f;--sobreAcento:#0a2417;--gradAcento:linear-gradient(120deg,#ffc21a,#ffe07a 50%,#ffd23f);--brilho:rgba(255,210,63,.45);--linhaEsc:rgba(255,255,255,.16);--vidro:rgba(10,36,23,.6);--seda:rgba(23,160,90,.16);--spot:rgba(23,160,90,.14);--heroiFundo:radial-gradient(42% 38% at 72% 30%,rgba(23,160,90,.55),transparent 70%),radial-gradient(50% 50% at 12% 85%,rgba(255,210,63,.16),transparent 70%),linear-gradient(160deg,#0f3a25,#0a2417 60%,#06170e);--finalFundo:radial-gradient(60% 70% at 50% 100%,rgba(23,160,90,.55),transparent 70%),#0a2417;--ft:Oswald;--fl:Oswald;--fe:Fraunces;--fb:Nunito}
+:root{--gut:max(20px,env(safe-area-inset-left,0px))}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--fb),system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
-.demo{background:var(--escuro);color:var(--clara);font-size:.78rem;text-align:center;padding:8px 14px}
-header{position:sticky;top:0;z-index:20;background:var(--headBg);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
-.logo{display:flex;align-items:center;gap:10px}
-.selo-logo{width:44px;height:44px;border-radius:50%;background:var(--logoBg);color:var(--logoCor,var(--cor));border:2px solid var(--logoCor,var(--cor));display:grid;place-items:center;flex:none}
-.selo-logo svg{width:26px;height:26px}
-.logo b{font-family:var(--fl);font-size:var(--logoTam);letter-spacing:var(--logoEsp);color:var(--headTxt);line-height:1;font-weight:700}
-.logo small{display:block;font-size:.72rem;color:var(--navTxt,var(--cinza));font-weight:700;margin-top:3px}
-.nav nav a{margin-left:18px;color:var(--navTxt,var(--cinza));font-size:.9rem;font-weight:700}
-.nav nav a:hover{color:var(--cor)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:var(--raioBtn);font-weight:800;font-size:.95rem;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer;font-family:inherit;text-align:center}
-.btn:hover{transform:translateY(-2px)}
-.btn-cor{background:var(--cor);color:var(--sobreCor);box-shadow:0 8px 20px var(--sombra)}
-.btn-wa{background:#25d366;color:#fff}
-.btn-br{background:#fff;color:var(--cor2);border:2px solid var(--cor)}
-.nav .btn{padding:10px 18px;font-size:.88rem}
-.hero{position:relative;overflow:hidden;background:var(--heroBg);color:var(--heroTxt);padding:70px 0 80px}
-.hero:before{content:"";position:absolute;inset:0;opacity:var(--padraoOp);background-image:var(--padrao);background-size:120px}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
-.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:18px}
-h1{font-family:var(--ft);font-weight:var(--ftPeso);text-transform:var(--ftCaixa);font-size:clamp(2.4rem,6.2vw,var(--h1Max));line-height:1.04;letter-spacing:.01em}
-h1 .palavra{display:inline-block}
-h1 em{font-style:var(--emEstilo);color:var(--destaque)}
-.hero p.lead{font-size:1.12rem;max-width:540px;margin:18px 0 26px;opacity:.92}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .btn-br{border-color:#fff}
-.hero .btn-cor2{background:var(--destaque);color:var(--sobreDestaque)}
-.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.selo{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--escuro);border-radius:12px;padding:8px 14px;font-size:.86rem;font-weight:700;box-shadow:0 6px 16px rgba(0,0,0,.12)}
-.selo b{font-family:var(--ft);font-size:1.1rem;color:var(--cor2)}
-.estrela{color:#f5b301}
-.cartao-topo{background:#fff;color:var(--escuro);border-radius:24px;padding:22px;box-shadow:0 24px 50px rgba(0,0,0,.2);transform:rotate(1.5deg)}
-.foto{border-radius:16px;aspect-ratio:4/3.4;background:var(--fotoBg);display:grid;place-items:center;text-align:center;color:var(--cor2);font-weight:800;font-size:.85rem;padding:14px}
-.foto svg{width:74px;height:74px;margin:0 auto 8px;display:block}
-.cartao-topo h3{font-family:var(--ft);font-size:1.3rem;margin:14px 0 2px;text-transform:var(--ftCaixa)}
-.cartao-topo p{font-size:.9rem;color:var(--cinza)}
-.aviso{background:var(--destaque);color:var(--sobreDestaque)}
-.aviso .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 22px;padding:14px 18px;font-weight:800;text-align:center}
-.aviso a{text-decoration:underline}
-section{padding:78px 0}
-h2{font-family:var(--ft);font-weight:var(--ftPeso);text-transform:var(--ftCaixa);font-size:clamp(2rem,4.4vw,2.9rem);line-height:1.08;color:var(--cor2)}
-.sub{color:var(--cinza);margin:10px 0 34px;max-width:640px;font-size:1.05rem}
-.unidades{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.uni{background:#fff;border:1px solid var(--linha);border-radius:22px;padding:26px;position:relative;overflow:hidden}
-.uni:after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:var(--clara2)}
-.uni>*{position:relative;z-index:1}
-.uni .tag{display:inline-block;background:var(--cor);color:var(--sobreCor);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
-.uni h3{font-family:var(--ft);font-size:1.7rem;text-transform:var(--ftCaixa);margin:12px 0 10px}
-.uni ul{list-style:none;margin-bottom:20px}
-.uni li{display:flex;gap:10px;padding:6px 0;border-bottom:1px dashed var(--linha);font-size:.96rem}
-.uni li span{width:22px;flex:none}
-.uni .acoes{display:flex;flex-wrap:wrap;gap:10px}
-.uni .acoes .btn{padding:12px 18px;font-size:.88rem}
-.abas{display:inline-flex;flex-wrap:wrap;background:#fff;border:1px solid var(--linha);border-radius:24px;padding:5px;margin-bottom:26px;gap:4px}
-.abas button{border:0;background:none;font-family:inherit;font-weight:800;font-size:.95rem;padding:10px 20px;border-radius:999px;cursor:pointer;color:var(--cinza)}
-.abas button.on{background:var(--cor);color:var(--sobreCor)}
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
-.serv{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
-.serv:hover{border-color:var(--cor);transform:translateY(-3px)}
-.serv .ico{width:42px;height:42px;border-radius:12px;background:var(--clara2);display:grid;place-items:center;font-size:1.3rem}
-.serv b{font-size:1.02rem}
-.serv .d{color:var(--cinza);font-size:.9rem}
-.serv button{margin-top:auto;align-self:flex-start;border:0;background:none;color:var(--cor2);font-weight:800;font-family:inherit;cursor:pointer;padding:0;font-size:.9rem}
-.serv button:hover{text-decoration:underline}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding-left:var(--gut);padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;font-weight:var(--ftPeso);text-wrap:balance}
+.eyebrow{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--acento);font-weight:800;display:inline-flex;gap:12px;align-items:center}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.titulo{font-family:var(--ft);text-transform:var(--caixa);line-height:1.04;letter-spacing:var(--ftEsp)}
+.titulo em{font-family:var(--fe);font-style:var(--emEstilo);color:var(--acento);text-transform:none;font-weight:var(--emPeso)}
+.claro .titulo em{color:var(--cor)}
+/* abertura: o logo real acende e a cortina sobe */
+.abertura{position:fixed;inset:0;z-index:100;background:var(--escuro);display:grid;place-items:center;pointer-events:none}
+.abertura .caixa{display:grid;justify-items:center;gap:20px}
+.abertura img{width:min(42vw,170px);height:auto;border-radius:50%;box-shadow:0 0 0 1px var(--linhaEsc),0 0 60px var(--brilho)}
+.abertura .nome{font-family:var(--fl);font-size:clamp(1.3rem,4vw,1.9rem);letter-spacing:var(--logoEsp);color:#fff}
+html:not(.anim) .abertura{display:none}
+/* topo flutuante */
+.topo{position:fixed;top:calc(34px + env(safe-area-inset-top,0px));left:0;right:0;z-index:50;transition:top .4s}
+.topo.solto{top:calc(10px + env(safe-area-inset-top,0px))}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;padding:6px 18px 6px 6px;border-radius:99px;background:var(--vidro);border:1px solid var(--linhaEsc);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.marca img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#fff}
+.marca b{font-family:var(--fl);font-size:var(--logoTam);letter-spacing:var(--logoEsp);line-height:1;display:block;font-weight:700}
+.marca small{display:block;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--acento);margin-top:3px}
+.menu{display:flex;gap:4px;padding:6px;border-radius:99px;background:var(--vidro);border:1px solid var(--linhaEsc);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.menu a{color:#fff;font-size:.84rem;font-weight:700;padding:8px 14px;border-radius:99px;transition:background .25s}
+.menu a:hover{background:rgba(255,255,255,.12)}
+@media(max-width:960px){.menu{display:none}}
+@media(max-width:560px){.marca small{display:none}.topo .btn span{display:none}.topo .btn{padding:12px}}
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:var(--raio);font-weight:800;font-size:.95rem;position:relative;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1);border:0;cursor:pointer;font-family:inherit}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.btn-brilho{color:var(--sobreAcento);background:var(--gradAcento);box-shadow:0 14px 34px -12px var(--brilho)}
+.btn-brilho::after{content:"";position:absolute;inset:-40% auto -40% -60%;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:brilho 3.6s ease-in-out infinite}
+@keyframes brilho{0%,60%{left:-60%}100%{left:130%}}
+.btn-linha{border:1px solid rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.04)}
+.btn-cor{background:var(--cor);color:#fff}
+.btn-contorno{border:1.5px solid var(--cor);color:var(--cor2);background:transparent}
+.topo .btn{padding:11px 18px;font-size:.85rem}
+/* herói */
+.heroi{position:relative;min-height:100svh;display:grid;align-items:center;padding:150px 0 100px;overflow:hidden;isolation:isolate;background:var(--escuro);color:#fff}
+.heroi::before{content:"";position:absolute;inset:-20%;z-index:-3;background:var(--heroiFundo)}
+.seda{position:absolute;z-index:-2;width:140vmax;height:140vmax;left:50%;top:50%;margin:-70vmax 0 0 -70vmax;background:conic-gradient(from 0deg,transparent 0 12%,var(--seda) 18%,transparent 26% 46%,var(--seda) 54%,transparent 62% 100%);border-radius:50%;animation:gira 40s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+#po{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.heroi-grade{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.heroi h1{font-size:clamp(2.6rem,6.6vw,var(--h1Max));margin:22px 0 0;max-width:13ch}
+.linha{display:block;overflow:hidden;padding-bottom:.06em}
+.linha>span{display:inline-block}
+.gira-palavra{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4em;margin:26px 0 12px;color:var(--mut);font-size:clamp(1.05rem,2.2vw,1.3rem)}
+.janela{display:inline-block;height:1.3em;overflow:hidden;vertical-align:bottom;position:relative;min-width:13ch}
+.janela span{position:absolute;left:0;top:0;font-family:var(--fe);font-style:var(--emEstilo);font-size:1.2em;line-height:1.05;color:var(--acento);white-space:nowrap;font-weight:var(--emPeso)}
+.heroi .lead{color:var(--mut);max-width:54ch;margin:0 0 30px;font-size:1.05rem}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;border:1px solid var(--linhaEsc);background:rgba(255,255,255,.06);font-size:.84rem;color:#fff;backdrop-filter:blur(6px)}
+.chip b{color:var(--acento)}
+/* vitrine: foto real em arco + selo girando + cartões flutuando */
+.vitrine{position:relative;width:100%;max-width:430px;justify-self:center}
+.vitrine .arco{position:relative;aspect-ratio:4/5;border-radius:240px 240px 26px 26px;overflow:hidden;box-shadow:0 0 0 1px var(--linhaEsc),0 50px 90px -40px rgba(0,0,0,.8)}
+.vitrine .arco img{width:100%;height:100%;object-fit:cover;transform:scale(1.08)}
+.vitrine .arco::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45))}
+.vitrine::before{content:"";position:absolute;inset:-16px 16px 16px -16px;border-radius:250px 250px 30px 30px;border:1px solid var(--linhaEsc)}
+.selo-g{position:absolute;width:150px;height:150px;left:-56px;bottom:40px;animation:gira 22s linear infinite;z-index:2}
+.selo-g circle{fill:var(--escuro);stroke:var(--linhaEsc)}
+.selo-g text{font-family:var(--fb);font-weight:800;font-size:9.4px;letter-spacing:2.8px;fill:var(--acento);text-transform:uppercase}
+.selo-miolo{position:absolute;width:64px;height:64px;left:-13px;bottom:83px;z-index:3;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px var(--acento)}
+.selo-miolo img{width:100%;height:100%;object-fit:cover}
+.flut{position:absolute;z-index:3;padding:12px 16px;border-radius:16px;background:#fff;color:var(--tinta);box-shadow:0 20px 40px -18px rgba(0,0,0,.55);font-size:.8rem;font-weight:700;line-height:1.25;display:flex;gap:10px;align-items:center}
+.flut b{font-family:var(--ft);font-size:1.45rem;color:var(--cor2);line-height:1}
+.flut .ic{width:34px;height:34px;border-radius:10px;background:var(--clara);color:var(--cor2);display:grid;place-items:center;flex:none}
+.flut .ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.f1{right:-26px;top:14%}.f2{right:-10px;bottom:-18px}
+.rolar{position:absolute;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:10px}
+.rolar i{width:1px;height:46px;background:linear-gradient(var(--acento),transparent);transform-origin:top;animation:desce 2s ease-in-out infinite}
+@keyframes desce{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media(max-width:900px){.heroi-grade{grid-template-columns:1fr}.vitrine{max-width:320px;margin:20px auto 0}.selo-g{width:116px;height:116px;left:-30px}.selo-miolo{width:50px;height:50px;left:3px;bottom:73px}.f1{right:-12px}.rolar{display:none}}
+/* faixa */
+.faixa{background:var(--gradAcento);color:var(--sobreAcento);overflow:hidden;padding:18px 0;transform:rotate(-1.6deg) scale(1.03);margin:-14px 0;position:relative;z-index:3}
+.faixa-trilho{display:flex;width:max-content;will-change:transform}
+.faixa-trilho span{font-family:var(--ft);font-weight:var(--ftPeso);font-size:clamp(1rem,2.2vw,1.4rem);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;padding-right:34px}
+.faixa-trilho span::after{content:"✦";margin-left:34px;font-size:.8em}
+/* seções */
+.claro{background:var(--fundo);color:var(--tinta)}
+.escuro-sec{background:var(--escuro);color:#fff}
+.escuro-sec .sub{color:var(--mut)!important}
+.sec{padding:clamp(80px,11vw,130px) 0}
+.sec h2,.cena-intro h2{font-size:clamp(2rem,5vw,3.6rem);margin:14px 0 14px;max-width:17ch}
+.sec .sub,.cena-intro .sub{color:var(--mut2);max-width:56ch;margin:0 0 42px;font-size:1.05rem}
+.claro .eyebrow{color:var(--cor)}
+/* avisos com borda animada */
+.avisos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.of{position:relative;border-radius:22px;padding:28px 24px;background:var(--escuro);color:#fff;overflow:hidden}
+.of::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:conic-gradient(from var(--ang,0deg),transparent 70%,var(--acento),transparent 85%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:borda 5s linear infinite;pointer-events:none}
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes borda{to{--ang:360deg}}
+.of .ic{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.08);color:var(--acento);display:grid;place-items:center;margin-bottom:16px}
+.of .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.of h3{font-family:var(--ft);font-size:1.35rem;text-transform:var(--caixa);line-height:1.15;margin-bottom:6px}
+.of p{margin:0;color:var(--mut);font-size:.92rem}
+/* cena presa na rolagem, com fotos reais */
+.cena-intro{padding:clamp(70px,9vw,110px) 0 10px}
+.cena{position:relative}
+.cabine{position:sticky;top:0;height:100svh;display:grid;place-items:center;padding:calc(84px + env(safe-area-inset-top,0px)) var(--gut) 28px}
+.painel{position:relative;width:100%;max-width:1150px;height:100%;max-height:620px;border-radius:28px;overflow:hidden;background:var(--escuro);color:#fff;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.etapa{position:absolute;inset:0;display:grid;grid-template-columns:1.05fr 1fr}
+.etapa+.etapa{opacity:0}
+.arte{position:relative;overflow:hidden}
+.arte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.arte::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,var(--escuro)),linear-gradient(180deg,transparent 50%,rgba(0,0,0,.55))}
+.arte .num{position:absolute;z-index:2;left:clamp(18px,3vw,34px);bottom:clamp(14px,2.5vw,26px);font-family:var(--ft);font-size:clamp(5rem,13vw,10rem);line-height:.8;color:transparent;-webkit-text-stroke:1.2px var(--acento)}
+.conteudo{padding:clamp(26px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.conteudo h3{font-family:var(--ft);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.05;text-transform:var(--caixa)}
+.conteudo h3 em{font-family:var(--fe);font-style:var(--emEstilo);color:var(--acento);text-transform:none;font-weight:var(--emPeso)}
+.conteudo p{margin:0;color:var(--mut);max-width:44ch}
+.conteudo ul{list-style:none;padding:0;margin:4px 0 6px;display:flex;flex-wrap:wrap;gap:8px}
+.conteudo li{border:1px solid var(--linhaEsc);border-radius:99px;padding:6px 13px;font-size:.82rem}
+.cortina{position:absolute;inset:0;z-index:5;background:var(--gradAcento);transform:scaleY(0);transform-origin:bottom}
+.visor{position:absolute;z-index:8;top:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:8px 16px;border-radius:99px;background:rgba(0,0,0,.6);border:1px solid var(--linhaEsc);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--acento);font-weight:800;white-space:nowrap;backdrop-filter:blur(8px)}
+.visor .pontos{display:flex;gap:5px}
+.visor .pontos i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.25);transition:background .3s,transform .3s}
+.visor .pontos i.on{background:var(--acento);transform:scale(1.3)}
+@media(max-width:820px){.etapa{grid-template-columns:1fr;grid-template-rows:42% 58%}.arte::after{background:linear-gradient(180deg,transparent 50%,var(--escuro))}.conteudo{justify-content:flex-start;gap:10px;padding:18px 20px}.conteudo p{font-size:.92rem}.painel{max-height:none;border-radius:22px}}
+@media(max-width:820px) and (max-height:760px){.conteudo p{display:none}}
+/* serviços: Spotlight Card */
+.abas{display:inline-flex;flex-wrap:wrap;gap:6px;padding:6px;border-radius:28px;background:#fff;border:1px solid var(--linha);margin-bottom:28px}
+.abas button{border:0;background:none;font:inherit;font-weight:800;font-size:.92rem;padding:10px 20px;border-radius:99px;cursor:pointer;color:var(--mut2);transition:background .25s,color .25s}
+.abas button.on{background:var(--escuro);color:#fff}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.cartao{position:relative;border-radius:22px;padding:26px 22px 22px;background:#fff;border:1px solid var(--linha);overflow:hidden;display:flex;flex-direction:column;gap:6px;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.cartao::before{content:"";position:absolute;inset:0;background:radial-gradient(220px circle at var(--mx,50%) var(--my,0%),var(--spot),transparent 70%);opacity:0;transition:opacity .35s;pointer-events:none}
+.cartao:hover::before{opacity:1}
+.cartao:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(0,0,0,.35)}
+.cartao .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--escuro);color:var(--acento);margin-bottom:12px}
+.cartao .ic svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.cartao h3{font-family:var(--ft);font-size:1.15rem;text-transform:var(--caixa);letter-spacing:.02em}
+.cartao .d{color:var(--mut2);font-size:.9rem}
+.cartao button{margin-top:auto;padding-top:10px;align-self:flex-start;border:0;background:none;color:var(--cor2);font:inherit;font-weight:800;font-size:.88rem;cursor:pointer;position:relative}
+.cartao button:hover{text-decoration:underline}
 [hidden]{display:none!important}
-.agenda{background:var(--escuro);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}
-.agenda h2{color:#fff}
-.agenda .sub{color:var(--clara)}
-.passos{list-style:none;counter-reset:p}
-.passos li{counter-increment:p;display:flex;gap:14px;align-items:flex-start;margin-bottom:16px;opacity:.92}
-.passos li:before{content:counter(p);flex:none;width:30px;height:30px;border-radius:50%;background:var(--cor);color:var(--sobreCor);display:grid;place-items:center;font-weight:800}
-form{background:#fff;color:var(--escuro);border-radius:20px;padding:24px;display:grid;gap:14px}
-label{font-size:.85rem;font-weight:800;display:grid;gap:6px}
-select,input{font:inherit;padding:12px 14px;border:1.5px solid var(--linha);border-radius:12px;background:var(--fundo);color:var(--escuro);width:100%}
-select:focus,input:focus{outline:none;border-color:var(--cor)}
+/* galeria em mosaico (fotos do Instagram) */
+.mosaico{columns:4 220px;column-gap:14px}
+.mosaico figure{break-inside:avoid;margin:0 0 14px;border-radius:18px;overflow:hidden;position:relative;background:var(--escuro)}
+.mosaico img{width:100%;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.mosaico figure:hover img{transform:scale(1.06)}
+.mosaico figcaption{position:absolute;left:12px;bottom:12px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.55);padding:6px 11px;border-radius:99px;backdrop-filter:blur(6px)}
+/* unidades */
+.unidades{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.bloco{border-radius:24px;padding:32px;background:#fff;border:1px solid var(--linha);position:relative;overflow:hidden}
+.bloco.escuro{background:var(--escuro);color:#fff;border:0}
+.bloco .fachada{width:calc(100% + 64px);margin:-32px -32px 22px;aspect-ratio:16/9;object-fit:cover}
+.bloco .tag{display:inline-block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--cor)}
+.bloco.escuro .tag{color:var(--acento)}
+.bloco h3{font-family:var(--ft);font-size:1.8rem;text-transform:var(--caixa);margin:8px 0 14px}
+.bloco ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.bloco li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem}
+.bloco li .ic{width:22px;height:22px;flex:none;color:var(--cor)}
+.bloco.escuro li .ic{color:var(--acento)}
+.bloco li .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.bloco .links{display:flex;flex-wrap:wrap;gap:10px}
+.bloco .links .btn{padding:12px 18px;font-size:.88rem}
+.bloco.escuro .btn-contorno{border-color:var(--acento);color:#fff}
+/* como funciona: pilha */
+.pilha{display:grid;gap:22px}
+.passo{position:sticky;top:calc(96px + var(--i)*18px);border-radius:24px;padding:clamp(26px,4vw,44px);min-height:200px;display:grid;grid-template-columns:auto 1fr;gap:18px 30px;align-items:center;box-shadow:0 -10px 40px -24px rgba(0,0,0,.4)}
+.passo:nth-child(1){background:var(--escuro);color:#fff}
+.passo:nth-child(2){background:var(--cor);color:#fff}
+.passo:nth-child(3){background:var(--acento);color:var(--sobreAcento)}
+.passo .n{font-family:var(--ft);font-size:clamp(3.6rem,9vw,6rem);line-height:.8;color:transparent;-webkit-text-stroke:1.2px currentColor;opacity:.85}
+.passo h3{font-family:var(--ft);font-size:clamp(1.3rem,2.6vw,1.9rem);text-transform:var(--caixa)}
+.passo p{margin:8px 0 0;opacity:.85;max-width:52ch}
+@media(max-width:600px){.passo{grid-template-columns:1fr;min-height:0}}
+/* agendamento */
+.agenda{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+form{background:#fff;color:var(--tinta);border-radius:24px;padding:28px;display:grid;gap:14px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+label{font-size:.82rem;font-weight:800;display:grid;gap:6px;letter-spacing:.02em}
+select,input{font:inherit;padding:13px 14px;border:1.5px solid var(--linha);border-radius:14px;background:var(--fundo);color:var(--tinta);width:100%}
+select:focus,input:focus{outline:none;border-color:var(--cor);box-shadow:0 0 0 4px var(--clara)}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.previa-msg{background:var(--clara2);border-radius:14px;padding:12px 14px;font-size:.9rem;color:var(--cor2);min-height:48px}
-.nota{font-size:.8rem;color:var(--cinza)}
+.previa-msg{background:var(--clara);border-radius:14px;padding:14px;font-size:.9rem;color:var(--cor2);min-height:52px;font-style:italic}
+.nota{font-size:.78rem;color:var(--mut2);margin:0}
 form .btn{width:100%}
-.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
-.num{background:#fff;border:1px solid var(--linha);border-radius:22px;padding:30px 16px}
-.num b{display:block;font-family:var(--ft);font-size:3.2rem;color:var(--cor);line-height:1;font-weight:700}
-.num span{color:var(--cinza);font-weight:700}
-.centro{text-align:center;margin-top:22px}
-details{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:18px 20px;margin-bottom:12px}
-summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.btn-wa{background:#25d366;color:#fff}
+@media(max-width:860px){.agenda{grid-template-columns:1fr}.duas{grid-template-columns:1fr}}
+/* números */
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.numeros .of{text-align:center;padding:36px 20px}
+.numeros b{display:block;font-family:var(--ft);font-size:clamp(3.2rem,7vw,5rem);line-height:1;color:var(--acento);font-variant-numeric:tabular-nums}
+.numeros span{color:var(--mut);font-weight:700}
+@media(max-width:760px){.numeros{grid-template-columns:1fr}}
+.centro{text-align:center;margin-top:26px}
+/* dúvidas */
+details{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:20px 22px;margin-bottom:12px;transition:box-shadow .3s}
+details[open]{box-shadow:0 20px 40px -30px rgba(0,0,0,.35)}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;font-size:1.02rem}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--cor);font-size:1.3rem;line-height:1}
-details[open] summary:after{content:"–"}
-details p{margin-top:10px;color:var(--cinza)}
-.planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.plano{background:#fff;border:1px solid var(--linha);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:10px}
-.plano.dest{background:var(--escuro);color:#fff;border-color:var(--escuro)}
-.plano h3{font-family:var(--ft);font-size:1.6rem;text-transform:var(--ftCaixa)}
-.plano .preco{font-family:var(--ft);font-size:1.3rem;color:var(--destaque)}
-.plano ul{list-style:none;display:grid;gap:6px;margin-bottom:8px}
-.plano li:before{content:"✓ ";color:var(--destaque);font-weight:800}
-.plano .btn{margin-top:auto}
-footer{background:var(--cor2);color:var(--clara);padding:40px 0 90px;font-size:.92rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
-footer b{color:#fff;font-family:var(--fl);font-size:1.2rem;letter-spacing:.04em}
-.flutua{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 10px 26px rgba(0,0,0,.25)}
-.ac .rv{opacity:0}
-@media (max-width:860px){
-  .hero .wrap,.agenda{grid-template-columns:1fr}
-  .cartao-topo{transform:none;max-width:420px}
-  .nav nav{display:none}
-  .numeros{grid-template-columns:1fr}
-  .agenda{padding:26px 18px}
-  .duas{grid-template-columns:1fr}
-  section{padding:60px 0}
-  .nav>.btn{display:none}
-}
-@media (prefers-reduced-motion:reduce){.ac .rv{opacity:1}*{transition:none!important;scroll-behavior:auto!important}}
+summary::after{content:"+";color:var(--cor);font-size:1.4rem;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--mut2)}
+/* final */
+.final{position:relative;padding:130px 0 120px;text-align:center;overflow:hidden;background:var(--finalFundo);color:#fff;isolation:isolate}
+.final .fundo-foto{position:absolute;inset:0;z-index:-1;opacity:.22;background-size:cover;background-position:center;filter:saturate(.8)}
+.final h2{font-size:clamp(2.4rem,7vw,5.2rem);max-width:14ch;margin:16px auto 22px}
+.final p{color:var(--mut);max-width:46ch;margin:0 auto 34px}
+.final .eyebrow{justify-content:center}
+/* crédito + rodapé */
+.credito{background:var(--escuro);border-top:1px solid var(--linhaEsc);padding:44px 0;text-align:center;color:var(--mut)}
+.credito p{margin:0 auto 18px;max-width:520px;font-size:.95rem}
+.credito strong{color:var(--acento);letter-spacing:.08em}
+.credito a{display:inline-block;padding:11px 24px;border-radius:99px;border:1px solid var(--acento);color:#fff;font-size:.85rem;transition:background .3s,color .3s}
+.credito a:hover{background:var(--acento);color:var(--sobreAcento)}
+footer{background:var(--escuro);color:var(--mut);font-size:.82rem;padding:24px 0 calc(90px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--linhaEsc)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--acento)}
+.demo{position:fixed;top:0;left:0;right:0;z-index:60;background:var(--escuro);color:var(--mut);font-size:.72rem;text-align:center;padding:6px 12px;border-bottom:1px solid var(--linhaEsc)}
+@media(max-width:700px){.demo-mais{display:none}.demo{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.zap{position:fixed;z-index:55;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));height:58px;padding:0 20px;border-radius:99px;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;font-weight:800;box-shadow:0 14px 30px -10px rgba(0,0,0,.55);transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.zap svg{width:26px;height:26px;fill:#fff}
+.zap.app{background:var(--gradAcento);color:var(--sobreAcento)}.zap.app svg{fill:var(--sobreAcento)}
+.zap.oculto{opacity:0;transform:translateY(16px) scale(.9);pointer-events:none}
+:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+.faisca{position:fixed;z-index:200;width:6px;height:6px;border-radius:50%;background:var(--acento);pointer-events:none}
+.anim .heroi .eyebrow,.anim .heroi .gira-palavra,.anim .heroi .lead,.anim .heroi .acoes,.anim .heroi .chips,.anim .vitrine,.anim [data-entra]{visibility:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.cena{height:auto!important}.cabine{position:relative;height:auto}.painel{height:auto;max-height:none;display:grid;gap:2px}.etapa{position:relative;opacity:1!important;min-height:440px}.cortina,.visor{display:none}}
 </style>
 </head>
 <body>
-<div class="demo">Prévia de demonstração feita por Marcos para a Prioritá Vet · fotos, textos e horários ficam do jeito que vocês quiserem</div>
-<header><div class="wrap nav">
-<a class="logo" href="#topo" aria-label="PRIORITÁ VET"><span class="selo-logo"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><ellipse cx="24" cy="38" rx="10" ry="13"/><ellipse cx="44" cy="22" rx="10" ry="13"/><ellipse cx="64" cy="22" rx="10" ry="13"/><ellipse cx="82" cy="38" rx="10" ry="13"/><path d="M53 46c18 0 32 20 27 33-4 10-17 6-27 6s-23 4-27-6c-5-13 9-33 27-33z"/></g></svg></span><span><b>PRIORITÁ VET</b><small>Onde o seu pet é prioridade</small></span></a>
-<nav><a href="#unidades">Unidades</a><a href="#servicos">Serviços</a><a href="#agendar">Agendar</a><a href="#duvidas">Dúvidas</a></nav>
-<a class="btn btn-cor" href="#agendar">Agendar horário</a>
+<div class="abertura" aria-hidden="true"><div class="caixa"><img src="img/logo.webp" alt=""><span class="nome">PRIORITÁ VET</span></div></div>
+<div class="demo">Prévia feita por Marcos para a Prioritá Vet<span class="demo-mais"> · fotos do Instagram de vocês · textos e horários ficam do jeito que vocês quiserem</span></div>
+<header class="topo"><div class="wrap">
+<a class="marca" href="#inicio"><img src="img/logo.webp" alt=""><span><b>PRIORITÁ VET</b><small>Onde o seu pet é prioridade</small></span></a>
+<nav class="menu"><a href="#historia">Sem espera</a><a href="#servicos">Serviços</a><a href="#galeria">Fotos</a><a href="#unidades">Unidades</a></nav>
+<a class="btn btn-brilho" href="#agendar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span>Agendar horário</span></a>
 </div></header>
-<main id="topo">
-<section class="hero"><div class="wrap"><div>
-<span class="eyebrow rv">Moinhos de Vento · Jardim Botânico</span>
-<h1><span class="palavra">Onde</span> <span class="palavra">o</span> <span class="palavra">seu</span> <span class="palavra">pet</span> <span class="palavra">é</span> <em class="palavra">prioridade</em></h1>
-<p class="lead rv">Consultório veterinário e estética animal em Porto Alegre. Aqui é tudo com hora marcada: seu pet chega e já é atendido, sem espera.</p>
-<div class="cta rv"><a class="btn btn-br" href="#agendar">Agendar pelo WhatsApp</a><a class="btn btn-cor" style="background:#0f7c44" href="#servicos">Ver serviços</a></div>
-<div class="selos rv"><span class="selo"><span class="estrela">★</span><b>4,9</b> no Google · 57 avaliações</span><span class="selo">🕘 Sábado 9h às 13h (Moinhos)</span><span class="selo">📅 Só com hora marcada</span></div>
+<main id="inicio">
+<section class="heroi"><div class="seda"></div><canvas id="po" aria-hidden="true"></canvas>
+<div class="wrap heroi-grade"><div>
+<span class="eyebrow">Moinhos de Vento · Jardim Botânico</span>
+<h1 class="titulo"><span class="linha"><span>Onde o seu</span></span><span class="linha"><span>pet é <em>prioridade</em></span></span></h1>
+<p class="gira-palavra">Hora marcada para <span class="janela"><span>banho e tosa</span><span>consulta</span><span>vacina</span><span>exames</span><span>hidratação</span></span></p>
+<p class="lead">Consultório veterinário e estética animal em Porto Alegre. Aqui é tudo com hora marcada: seu pet chega e já é atendido, sem espera.</p>
+<div class="acoes"><a class="btn btn-brilho" href="#agendar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg> Agendar pelo WhatsApp</a><a class="btn btn-linha" href="#unidades">Ver as 2 unidades</a></div>
+<div class="chips"><span class="chip">★ <b>4,9</b> no Google · 57 avaliações</span><span class="chip">Sábado 9h às 13h (Moinhos)</span><span class="chip">Só com hora marcada</span></div>
 </div>
-<div class="cartao-topo rv"><div class="foto"><div><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><ellipse cx="24" cy="38" rx="10" ry="13"/><ellipse cx="44" cy="22" rx="10" ry="13"/><ellipse cx="64" cy="22" rx="10" ry="13"/><ellipse cx="82" cy="38" rx="10" ry="13"/><path d="M53 46c18 0 32 20 27 33-4 10-17 6-27 6s-23 4-27-6c-5-13 9-33 27-33z"/></g></svg><br>Aqui entra uma foto de vocês<br>(um pet saindo do banho, por exemplo)</div></div><h3>Banho, tosa e veterinário</h3><p>Nas duas unidades, com o mesmo cuidado.</p></div>
+<div class="vitrine"><div class="arco"><img src="img/heroi.webp" alt="Shih-tzu na entrada da Prioritá Vet"></div><svg class="selo-g" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/><defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><text><textPath href="#circ">★ 4,9 no Google · Porto Alegre · </textPath></text></svg><div class="selo-miolo"><img src="img/logo.webp" alt=""></div><div class="flut f1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>0</b> min<br>de espera</span></div><div class="flut f2"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span>2 unidades<br>em POA</span></div></div>
+</div>
+<div class="rolar"><i></i>role</div>
+</section>
+<div class="faixa" aria-hidden="true"><div class="faixa-trilho" id="faixa"><span>Banho e tosa</span><span>Consultas</span><span>Vacinas</span><span>Exames</span><span>Hidratação</span><span>Banho terapêutico</span><span>Desembolo</span><span>Penteados</span><span>Banho e tosa</span><span>Consultas</span><span>Vacinas</span><span>Exames</span><span>Hidratação</span><span>Banho terapêutico</span><span>Desembolo</span><span>Penteados</span></div></div>
+<section class="sec claro"><div class="wrap">
+<span class="eyebrow" data-entra>Fim de ano</span><h2 class="titulo" data-entra data-palavras>A agenda de dezembro está enchendo</h2><p class="sub" data-entra>Os avisos do Instagram, aqui em destaque para ninguém perder.</p>
+<div class="avisos" data-entra data-escada><article class="of"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M3 13h18M12 9v12M12 9c-2-4-6-4-6-1.5S10 9 12 9zM12 9c2-4 6-4 6-1.5S14 9 12 9z"/></svg></span><h3>Recesso de 30/12 a 10/01</h3><p>As duas unidades param para recarregar as energias.</p></article><article class="of"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Agenda de fim de ano</h3><p>Não deixe para agendar o horário do seu pet de última hora.</p></article><article class="of"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Sábado de manhã</h3><p>Moinhos de Vento atende aos sábados, das 9h às 13h.</p></article></div>
 </div></section>
-<div class="aviso"><div class="wrap"><span>🎄 Recesso de 30/12 a 10/01</span><span>A agenda de fim de ano está enchendo: <a href="#agendar">garanta o horário do seu pet</a></span></div></div>
-<section id="unidades"><div class="wrap">
-<h2 class="rv">Escolha a unidade mais perto de você</h2><p class="sub rv">As duas fazem consulta veterinária e banho e tosa. Cada uma tem o seu WhatsApp: o botão já abre a conversa com a unidade certa.</p>
-<div class="unidades"><article class="uni rv"><span class="tag">Unidade 1</span><h3>Moinhos de Vento</h3><ul><li><span>📍</span>Rua Marquês do Herval, 210</li><li><span>📞</span>(51) 99119-5164</li><li><span>🕘</span>Sábado das 9h às 13h · semana: confirme pelo WhatsApp</li></ul><div class="acoes"><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/5551991195164?text=Oi%21%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20unidade%20Moinhos%20de%20Vento.">WhatsApp da unidade</a><a class="btn btn-br" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Priorit%C3%A1%20Vet%20Rua%20Marqu%C3%AAs%20do%20Herval%20210%20Porto%20Alegre">Como chegar</a></div></article><article class="uni rv"><span class="tag">Unidade 2</span><h3>Jardim Botânico</h3><ul><li><span>📍</span>Rua La Plata, 657</li><li><span>📞</span>(51) 99363-9188</li><li><span>🕘</span>Horários: confirme pelo WhatsApp</li></ul><div class="acoes"><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/5551993639188?text=Oi%21%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20unidade%20Jardim%20Bot%C3%A2nico.">WhatsApp da unidade</a><a class="btn btn-br" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Priorit%C3%A1%20Vet%20Rua%20La%20Plata%20657%20Porto%20Alegre">Como chegar</a></div></article></div></div></section>
-<section id="servicos" style="background:#fff"><div class="wrap">
-<h2 class="rv">Nossos serviços</h2><p class="sub rv">Toque em um serviço para já deixar ele escolhido no agendamento.</p>
-<div class="abas rv" role="tablist"><button class="on" data-aba="estetica" role="tab" aria-selected="true">🛁 Estética</button><button class="" data-aba="vet" role="tab" aria-selected="false">🩺 Veterinário</button></div><div class="grade" id="aba-estetica"></div><div class="grade" id="aba-vet" hidden></div>
+<section class="claro" id="historia"><div class="wrap cena-intro"><span class="eyebrow" data-entra>O diferencial</span><h2 class="titulo" data-entra data-palavras>Sem fila, sem espera: hora marcada de verdade</h2><p class="sub" data-entra>Role a página e veja como funciona o atendimento da Prioritá.</p></div>
+<div class="cena" id="cena" style="height:360vh"><div class="cabine"><div class="painel">
+<div class="visor"><span class="pontos"><i></i><i></i><i></i></span><span id="visor-txt"></span></div>
+<div class="etapa"><div class="arte"><img src="img/cena-1.webp" alt="" loading="lazy"><span class="num">01</span></div><div class="conteudo"><span class="eyebrow">Você agenda</span><h3>Você <em>agenda</em> pelo WhatsApp</h3><p>Escolha o serviço e a unidade mais perto de você. A mensagem já vai pronta para o WhatsApp da unidade certa.</p><ul><li>Moinhos de Vento</li><li>Jardim Botânico</li></ul></div></div><div class="etapa"><div class="arte"><img src="img/cena-2.webp" alt="" loading="lazy"><span class="num">02</span></div><div class="conteudo"><span class="eyebrow">Chega no horário</span><h3>Chega no <em>horário</em></h3><p>Trabalhamos só com hora marcada, na estética e no veterinário, para o seu pet não ficar esperando.</p><ul><li>Sem fila</li><li>Sem sala de espera cheia</li></ul></div></div><div class="etapa"><div class="arte"><img src="img/cena-3.webp" alt="" loading="lazy"><span class="num">03</span></div><div class="conteudo"><span class="eyebrow">Já é atendido</span><h3>Seu pet já é <em>atendido</em></h3><p>Ele entra em seguida e é tratado com tranquilidade. Depois é só vir buscar, porque ele fica morrendo de saudade.</p><ul><li>Banho e tosa</li><li>Consultas</li><li>Vacinas</li></ul></div></div><div class="cortina"></div>
+</div></div></div></section>
+<section id="servicos" class="sec claro"><div class="wrap">
+<span class="eyebrow" data-entra>Serviços</span><h2 class="titulo" data-entra data-palavras>Estética e veterinário nas duas unidades</h2><p class="sub" data-entra>Toque em um serviço para já deixar ele escolhido no agendamento.</p>
+<div class="abas" role="tablist" data-entra><button class="on" data-aba="estetica" role="tab" aria-selected="true">Estética</button><button class="" data-aba="vet" role="tab" aria-selected="false">Veterinário</button></div><div class="grade" id="aba-estetica"></div><div class="grade" id="aba-vet" hidden></div>
 </div></section>
-
-<section id="agendar"><div class="wrap"><div class="agenda"><div>
-<h2 class="rv">Agende em 30 segundos</h2><p class="sub rv">Escolha o serviço e a unidade. A mensagem chega pronta no WhatsApp da unidade, e é só confirmar o horário.</p><ol class="passos rv"><li>Escolha o serviço e a unidade aqui ao lado.</li><li>Chegue no horário marcado: seu pet é atendido em seguida, sem espera.</li><li>Venha buscar assim que ele estiver pronto (ele fica morrendo de saudade!).</li></ol></div>
-<form id="form" class="rv" novalidate>
+<section id="galeria" class="sec escuro-sec"><div class="wrap">
+<span class="eyebrow" data-entra>Direto do Instagram</span><h2 class="titulo" data-entra data-palavras>Quem passou por aqui</h2><p class="sub" data-entra>Alguns dos clientes mais fofos de Porto Alegre, saindo da Prioritá.</p>
+<div class="mosaico"><figure><img src="img/galeria-01.webp" alt="Depois do banho" loading="lazy"><figcaption>Depois do banho</figcaption></figure><figure><img src="img/galeria-02.webp" alt="PRIORITÁ VET" loading="lazy"></figure><figure><img src="img/galeria-03.webp" alt="Prontinho" loading="lazy"><figcaption>Prontinho</figcaption></figure><figure><img src="img/galeria-04.webp" alt="PRIORITÁ VET" loading="lazy"></figure><figure><img src="img/galeria-05.webp" alt="PRIORITÁ VET" loading="lazy"></figure><figure><img src="img/galeria-06.webp" alt="Lacinho novo" loading="lazy"><figcaption>Lacinho novo</figcaption></figure><figure><img src="img/galeria-07.webp" alt="PRIORITÁ VET" loading="lazy"></figure><figure><img src="img/galeria-08.webp" alt="PRIORITÁ VET" loading="lazy"></figure></div>
+</div></section>
+<section id="unidades" class="sec claro"><div class="wrap">
+<span class="eyebrow" data-entra>Unidades</span><h2 class="titulo" data-entra data-palavras>Escolha a mais perto de você</h2><p class="sub" data-entra>As duas fazem consulta veterinária e banho e tosa. Cada uma tem o seu WhatsApp.</p>
+<div class="unidades"><article class="bloco escuro" data-entra><span class="tag">Unidade 1</span><h3>Moinhos de Vento</h3><ul><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span>Rua Marquês do Herval, 210</span></li><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><span>(51) 99119-5164</span></li><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Sábado das 9h às 13h · semana: confirme pelo WhatsApp</span></li></ul><div class="links"><a class="btn btn-brilho" target="_blank" rel="noopener" href="https://wa.me/5551991195164?text=Oi%21%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20unidade%20Moinhos%20de%20Vento.">WhatsApp da unidade</a><a class="btn btn-contorno" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Priorit%C3%A1%20Vet%20Rua%20Marqu%C3%AAs%20do%20Herval%20210%20Porto%20Alegre">Como chegar</a></div></article><article class="bloco" data-entra><span class="tag">Unidade 2</span><h3>Jardim Botânico</h3><ul><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span>Rua La Plata, 657</span></li><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><span>(51) 99363-9188</span></li><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Horários: confirme pelo WhatsApp</span></li></ul><div class="links"><a class="btn btn-cor" target="_blank" rel="noopener" href="https://wa.me/5551993639188?text=Oi%21%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20unidade%20Jardim%20Bot%C3%A2nico.">WhatsApp da unidade</a><a class="btn btn-contorno" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Priorit%C3%A1%20Vet%20Rua%20La%20Plata%20657%20Porto%20Alegre">Como chegar</a></div></article></div>
+</div></section>
+<section class="sec claro" style="padding-top:0"><div class="wrap">
+<span class="eyebrow" data-entra>Como funciona</span><h2 class="titulo" data-entra data-palavras>Três passos e pronto</h2>
+<div class="pilha" style="margin-top:36px"><div class="passo" style="--i:0"><span class="n">01</span><div><h3>Escolha o serviço e a unidade</h3><p>No formulário logo abaixo, ou tocando em &quot;Agendar este&quot; em qualquer serviço.</p></div></div><div class="passo" style="--i:1"><span class="n">02</span><div><h3>Confirme o horário no WhatsApp</h3><p>A mensagem chega pronta na unidade certa. É só combinar o melhor horário.</p></div></div><div class="passo" style="--i:2"><span class="n">03</span><div><h3>Chegue no horário marcado</h3><p>Seu pet é atendido em seguida. Depois é só vir buscar!</p></div></div></div>
+</div></section>
+<section id="agendar" class="sec escuro-sec"><div class="wrap agenda">
+<div><span class="eyebrow" data-entra>Agendamento</span><h2 class="titulo" data-entra data-palavras>Agende em 30 segundos</h2><p class="sub" data-entra>Escolha o serviço e a unidade. A mensagem chega pronta no WhatsApp da unidade, e é só confirmar o horário.</p></div>
+<form id="form" novalidate data-entra>
 <label>Serviço<select id="f-serv"></select></label>
 <div class="duas"><label>Unidade<select id="f-uni"><option value="5551991195164">Moinhos de Vento</option><option value="5551993639188">Jardim Botânico</option></select></label><label>Nome do pet<input id="f-pet" placeholder="Ex.: Brisa" maxlength="30" autocomplete="off"></label></div>
 <label>Melhor dia<select id="f-dia"><option>O quanto antes</option><option>Durante a semana</option><option>Sábado de manhã</option></select></label>
 <div class="previa-msg" id="f-msg" aria-live="polite"></div>
-<button class="btn btn-wa" type="submit">Enviar pelo WhatsApp</button>
-</form></div></div></section>
-<section style="background:#fff"><div class="wrap">
-<h2 class="rv">Quem leva, recomenda</h2><p class="sub rv">As avaliações do Google falam por nós.</p>
-<div class="numeros"><div class="num rv"><b data-conta="4.9" data-dec="1">4,9</b><span>nota no Google</span></div><div class="num rv"><b data-conta="57" data-dec="0">57</b><span>avaliações</span></div><div class="num rv"><b data-conta="2" data-dec="0">2</b><span>unidades em Porto Alegre</span></div></div>
-<p class="centro rv"><a class="btn btn-br" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Priorit%C3%A1%20Vet%20Porto%20Alegre">Ler as avaliações no Google</a></p>
+<button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg> Enviar pelo WhatsApp</button>
+</form></div></section>
+<section class="sec claro"><div class="wrap">
+<span class="eyebrow" data-entra>No Google</span><h2 class="titulo" data-entra data-palavras>Quem leva, recomenda</h2><p class="sub" data-entra>As avaliações do Google falam por nós.</p>
+<div class="numeros" data-entra data-escada><article class="of"><b data-conta="4.9" data-dec="1">4,9</b><span>nota no Google</span></article><article class="of"><b data-conta="57" data-dec="0">57</b><span>avaliações</span></article><article class="of"><b data-conta="2" data-dec="0">2</b><span>unidades em Porto Alegre</span></article></div>
+<p class="centro" data-entra><a class="btn btn-contorno" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Priorit%C3%A1%20Vet%20Porto%20Alegre">Ler as avaliações no Google</a></p>
 </div></section>
-<section id="duvidas"><div class="wrap" style="max-width:820px">
-<h2 class="rv">Dúvidas frequentes</h2><p class="sub rv">Respostas rápidas antes de você chamar a gente.</p><details class="rv"><summary>Preciso agendar?</summary><p>Sim. Trabalhamos só com horário marcado, tanto na estética quanto no veterinário, para o seu pet não ficar esperando.</p></details><details class="rv"><summary>As duas unidades fazem os mesmos serviços?</summary><p>Sim. Moinhos de Vento e Jardim Botânico têm atendimento veterinário e banho e tosa.</p></details><details class="rv"><summary>Vocês abrem no sábado?</summary><p>A unidade Moinhos de Vento atende aos sábados, das 9h às 13h. Para a unidade Jardim Botânico, confirme pelo WhatsApp.</p></details><details class="rv"><summary>E no fim de ano?</summary><p>Estaremos de recesso de 30/12 a 10/01. A agenda de dezembro já está enchendo, então agende com antecedência.</p></details><details class="rv"><summary>Posso chegar um pouco atrasado?</summary><p>Pedimos que chegue no horário, para não atrasar os próximos banhos. E venha buscar seu pet assim que ele estiver pronto.</p></details>
+<section id="duvidas" class="sec claro" style="padding-top:0"><div class="wrap" style="max-width:860px">
+<span class="eyebrow" data-entra>Dúvidas</span><h2 class="titulo" data-entra data-palavras>Perguntas frequentes</h2><p class="sub" data-entra>Respostas rápidas antes de você chamar a gente.</p>
+<details data-entra><summary>Preciso agendar?</summary><p>Sim. Trabalhamos só com horário marcado, tanto na estética quanto no veterinário, para o seu pet não ficar esperando.</p></details><details data-entra><summary>As duas unidades fazem os mesmos serviços?</summary><p>Sim. Moinhos de Vento e Jardim Botânico têm atendimento veterinário e banho e tosa.</p></details><details data-entra><summary>Vocês abrem no sábado?</summary><p>A unidade Moinhos de Vento atende aos sábados, das 9h às 13h. Para a unidade Jardim Botânico, confirme pelo WhatsApp.</p></details><details data-entra><summary>E no fim de ano?</summary><p>Estaremos de recesso de 30/12 a 10/01. A agenda de dezembro já está enchendo, então agende com antecedência.</p></details><details data-entra><summary>Posso chegar um pouco atrasado?</summary><p>Pedimos que chegue no horário, para não atrasar os próximos banhos. E venha buscar seu pet assim que ele estiver pronto.</p></details>
+</div></section>
+<section class="final"><div class="fundo-foto" style="background-image:url(img/final.webp)"></div><div class="wrap">
+<span class="eyebrow" data-entra>Prioritá Vet</span><h2 class="titulo" data-entra data-palavras>Seu pet merece ser prioridade</h2><p data-entra>Escolha a unidade, o serviço e pronto: a gente cuida do resto.</p>
+<a id="cta-final" class="btn btn-brilho" href="#agendar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg> Agendar agora</a>
 </div></section>
 </main>
-<footer><div class="wrap"><div><b>PRIORITÁ VET</b><br>Onde o seu pet é prioridade</div><div>Moinhos de Vento · Rua Marquês do Herval, 210 · (51) 99119-5164<br>Jardim Botânico · Rua La Plata, 657 · (51) 99363-9188</div><div><a href="https://www.instagram.com/prioritavet/" target="_blank" rel="noopener">@prioritavet</a></div></div></footer>
-<a class="btn btn-wa flutua" href="#agendar">💬 Agendar</a>
+<section class="credito"><div class="wrap"><p>Prévia criada por <strong>Marcos · sites</strong> para mostrar como o site de vocês pode ficar.</p><a href="https://ameliacvps.github.io/marcos-sites/" target="_blank" rel="noopener">Ver outros trabalhos</a></div></section>
+<footer><div class="wrap"><span>Prioritá Vet · Moinhos de Vento (Rua Marquês do Herval, 210) · Jardim Botânico (Rua La Plata, 657) · Porto Alegre</span><a href="https://www.instagram.com/prioritavet/" target="_blank" rel="noopener">@prioritavet</a></div></footer>
+<a class="zap oculto" href="#agendar" aria-label="Agendar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span>Agendar</span></a>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
-var CFG={"abas": [{"k": "estetica", "rot": "🛁 Estética", "itens": [["🛁", "Banho", "Com produtos para o tipo de pelo"], ["✂️", "Tosa higiênica", "Patas, barriga e áreas íntimas"], ["💈", "Tosa na máquina", ""], ["✂️", "Tosa na tesoura", "Acabamento feito à mão"], ["💧", "Hidratação", "Pelo macio e brilhante"], ["🎨", "Tonalização", ""], ["🌿", "Banho terapêutico", ""], ["🪮", "Remoção de subpelo", "Ideal na troca de pelo"], ["🧶", "Desembolo", ""], ["💅", "Corte de unhas", ""], ["🦷", "Escovação de dentes", ""], ["👀", "Limpeza de olhos e ouvidos", ""], ["🎀", "Penteados", "O toque final"]]}, {"k": "vet", "rot": "🩺 Veterinário", "itens": [["🩺", "Consulta com clínico geral", "Check-up e primeiras consultas"], ["👩‍⚕️", "Consulta com especialistas", ""], ["💉", "Vacinas", "Carteirinha em dia"], ["📄", "Atestado de saúde", "Para viagens e hospedagens"], ["🔬", "Exames de imagem e laboratoriais", ""], ["💊", "Aplicação de medicamentos", ""], ["🩹", "Retirada de pontos", ""]]}], "modelo": "Oi! Quero agendar {serv}{pet} na unidade {uni}. Melhor dia: {dia}.", "petTxt": " para o(a) {p}", "wa": "", "botaoServ": "Agendar este"};
+var CFG={"abas": [{"k": "estetica", "rot": "Estética", "itens": [{"i": "<circle cx=\"8\" cy=\"15\" r=\"4\"/><circle cx=\"16.5\" cy=\"9\" r=\"3\"/><circle cx=\"16\" cy=\"18\" r=\"2\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\"/>", "n": "Banho", "d": "Com produtos para o tipo de pelo"}, {"i": "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12\"/>", "n": "Tosa higiênica", "d": "Patas, barriga e áreas íntimas"}, {"i": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M5 12v6M8 12v6M11 12v6M14 12v6M17 12v6\"/>", "n": "Tosa na máquina", "d": "Rápida e uniforme"}, {"i": "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12\"/>", "n": "Tosa na tesoura", "d": "Acabamento feito à mão"}, {"i": "<path d=\"M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z\"/>", "n": "Hidratação", "d": "Pelo macio e brilhante"}, {"i": "<path d=\"M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z\"/>", "n": "Tonalização", "d": "Realça a cor natural"}, {"i": "<path d=\"M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z\"/>", "n": "Banho terapêutico", "d": "Para a pele sensível"}, {"i": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M5 12v6M8 12v6M11 12v6M14 12v6M17 12v6\"/>", "n": "Remoção de subpelo", "d": "Ideal na troca de pelo"}, {"i": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M5 12v6M8 12v6M11 12v6M14 12v6M17 12v6\"/>", "n": "Desembolo", "d": "Sem puxar, com paciência"}, {"i": "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12\"/>", "n": "Corte de unhas", "d": ""}, {"i": "<path d=\"M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7.5.4 2.6 1 6 2.5 6s1.5-4 2.5-5.5c.5-.8 1.5-.8 2 0 1 1.5 1 5.5 2.5 5.5s2.1-3.4 2.5-6c.5-3 2-4.5 2-7.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z\"/>", "n": "Escovação de dentes", "d": ""}, {"i": "<path d=\"m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z\"/>", "n": "Limpeza de olhos e ouvidos", "d": ""}, {"i": "<path d=\"M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z\"/>", "n": "Penteados", "d": "O toque final"}]}, {"k": "vet", "rot": "Veterinário", "itens": [{"i": "<path d=\"M5 3v6a5 5 0 0 0 10 0V3M5 3h2M13 3h2M10 14v2a5 5 0 0 0 10 0v-2\"/><circle cx=\"20\" cy=\"12\" r=\"2\"/>", "n": "Consulta com clínico geral", "d": "Check-up e primeiras consultas"}, {"i": "<path d=\"M5 3v6a5 5 0 0 0 10 0V3M5 3h2M13 3h2M10 14v2a5 5 0 0 0 10 0v-2\"/><circle cx=\"20\" cy=\"12\" r=\"2\"/>", "n": "Consulta com especialistas", "d": ""}, {"i": "<path d=\"m18 2 4 4M17 7l-9.5 9.5-3 .5.5-3L14.5 4.5M14 4l6 6M9.5 10.5l2 2M12 8l2 2M3 21l2.5-2.5\"/>", "n": "Vacinas", "d": "Carteirinha em dia"}, {"i": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 12 3 3 5-6\"/>", "n": "Atestado de saúde", "d": "Para viagens e hospedagens"}, {"i": "<path d=\"M6 21h12M9 17h6M12 17v4M10 3l4 0 0 7h-4zM14 10a5 5 0 0 1-2 9\"/>", "n": "Exames de imagem e laboratoriais", "d": ""}, {"i": "<path d=\"M9 3h6v6h6v6h-6v6H9v-6H3V9h6z\"/>", "n": "Aplicação de medicamentos", "d": ""}, {"i": "<path d=\"M9 3h6v6h6v6h-6v6H9v-6H3V9h6z\"/>", "n": "Retirada de pontos", "d": ""}]}], "modelo": "Oi! Quero agendar {serv}{pet} na unidade {uni}. Melhor dia: {dia}.", "petTxt": " para o(a) {p}", "wa": "", "botaoServ": "Agendar este", "alvoServ": "", "bolhas": true, "rgb": "255,255,255", "cena": ["Você agenda", "Chega no horário", "Já é atendido"]};
+var reduzido=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var CELULAR=matchMedia('(max-width: 820px), (hover: none) and (pointer: coarse)').matches;
+setTimeout(function(){if(!window.ScrollTrigger)document.documentElement.classList.remove('anim')},2500);
+
+// serviços (abas + cartões) e formulário que monta a mensagem do WhatsApp
 var fServ=document.getElementById('f-serv'),fUni=document.getElementById('f-uni'),fPet=document.getElementById('f-pet'),fDia=document.getElementById('f-dia'),fMsg=document.getElementById('f-msg');
 CFG.abas.forEach(function(a){
-  var g=document.createElement('optgroup');g.label=a.rot;
-  var grade=document.getElementById('aba-'+a.k);
+  var g=document.createElement('optgroup');g.label=a.rot;var grade=document.getElementById('aba-'+a.k);
   a.itens.forEach(function(it){
-    var o=document.createElement('option');o.textContent=it[1];g.appendChild(o);
-    var c=document.createElement('div');c.className='serv';
-    var i=document.createElement('span');i.className='ico';i.textContent=it[0];c.appendChild(i);
-    var b=document.createElement('b');b.textContent=it[1];c.appendChild(b);
-    if(it[2]){var d=document.createElement('span');d.className='d';d.textContent=it[2];c.appendChild(d)}
-    if(fServ){var bt=document.createElement('button');bt.type='button';bt.textContent=CFG.botaoServ+' →';
-      bt.onclick=function(){fServ.value=it[1];monta();document.getElementById('agendar').scrollIntoView({behavior:'smooth'})};c.appendChild(bt)}
+    var o=document.createElement('option');o.textContent=it.n;g.appendChild(o);
+    var c=document.createElement('article');c.className='cartao';
+    c.innerHTML='<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">'+it.i+'</svg></span><h3></h3>'+(it.d?'<span class="d"></span>':'');
+    c.querySelector('h3').textContent=it.n;if(it.d)c.querySelector('.d').textContent=it.d;
+    var b=document.createElement('button');b.type='button';b.textContent=CFG.botaoServ+' →';
+    b.onclick=function(){if(fServ){fServ.value=it.n;monta();document.getElementById('agendar').scrollIntoView({behavior:'smooth'})}else{window.open(CFG.alvoServ,'_blank','noopener')}};c.appendChild(b);
     grade.appendChild(c);
   });
   if(fServ)fServ.appendChild(g);
@@ -199,53 +344,97 @@ CFG.abas.forEach(function(a){
 document.querySelectorAll('.abas button').forEach(function(b){b.onclick=function(){
   document.querySelectorAll('.abas button').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});
   CFG.abas.forEach(function(a){document.getElementById('aba-'+a.k).hidden=a.k!==b.dataset.aba});
+  if(window.gsap&&!reduzido)gsap.from('#aba-'+b.dataset.aba+' .cartao',{y:30,autoAlpha:0,duration:.6,stagger:.05,ease:'expo.out'});
 }});
-function texto(){
-  var pet=fPet.value.trim();
-  var uni=fUni?fUni.options[fUni.selectedIndex].text:'';
-  return CFG.modelo.replace('{serv}',fServ.value.toLowerCase()).replace('{pet}',pet?CFG.petTxt.replace('{p}',pet):'').replace('{uni}',uni).replace('{dia}',fDia.value.toLowerCase());
-}
+function texto(){var pet=fPet.value.trim();var uni=fUni?fUni.options[fUni.selectedIndex].text:'';
+  return CFG.modelo.replace('{serv}',fServ.value.toLowerCase()).replace('{pet}',pet?CFG.petTxt.replace('{p}',pet):'').replace('{uni}',uni).replace('{dia}',fDia.value.toLowerCase())}
 function monta(){if(fMsg)fMsg.textContent='“'+texto()+'”'}
-if(fServ){
-  [fServ,fUni,fPet,fDia].forEach(function(e){if(e)e.addEventListener('input',monta)});
-  monta();
-  document.getElementById('form').addEventListener('submit',function(e){
-    e.preventDefault();
-    var n=fUni?fUni.value:CFG.wa,t=texto();
-    if(n.indexOf('http')===0){
-      if(navigator.clipboard)navigator.clipboard.writeText(t).catch(function(){});
-      window.open(n,'_blank','noopener');
-    }else window.open('https://wa.me/'+n+'?text='+encodeURIComponent(t),'_blank','noopener');
-  });
+if(fServ){[fServ,fUni,fPet,fDia].forEach(function(e){if(e)e.addEventListener('input',monta)});monta();
+  document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var n=fUni?fUni.value:CFG.wa,t=texto();
+    if(n.indexOf('http')===0){if(navigator.clipboard)navigator.clipboard.writeText(t).catch(function(){});window.open(n,'_blank','noopener')}
+    else window.open('https://wa.me/'+n+'?text='+encodeURIComponent(t),'_blank','noopener')})}
+
+// Spotlight Card: luz que segue o mouse
+if(!CELULAR)document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest('.cartao');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')});
+
+// partículas do herói (bolhas de banho ou pó brilhante): canvas 2D leve que pausa fora da tela
+(function(){var c=document.getElementById('po');if(!c||reduzido)return;var x=c.getContext('2d'),w,h,dpr=Math.min(devicePixelRatio||1,CELULAR?1.5:2),vis=true;
+  var N=CELULAR?18:42,ps=[];function tam(){w=c.clientWidth;h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0)}tam();addEventListener('resize',tam);
+  for(var i=0;i<N;i++)ps.push({x:(i*97)%100/100,y:(i*61)%100/100,r:CFG.bolhas?(3+(i%6)*2.6):(.6+(i%5)*.45),v:.010+(i%7)*.004,f:(i*13)%628/100});
+  new IntersectionObserver(function(en){vis=en[0].isIntersecting}).observe(c);
+  var t0=performance.now();(function q(t){requestAnimationFrame(q);if(!vis)return;var s=(t-t0)/1000;x.clearRect(0,0,w,h);
+    ps.forEach(function(p){var yy=((p.y-s*p.v)%1+1)%1*h,xx=p.x*w+Math.sin(s*.6+p.f)*18,a=.25+.3*Math.sin(s*1.4+p.f);x.beginPath();x.arc(xx,yy,p.r,0,6.283);
+      if(CFG.bolhas){x.strokeStyle='rgba('+CFG.rgb+','+(a+.15)+')';x.lineWidth=1.2;x.stroke();x.beginPath();x.arc(xx-p.r*.35,yy-p.r*.35,p.r*.22,0,6.283);x.fillStyle='rgba(255,255,255,'+(a+.2)+')';x.fill()}
+      else{x.fillStyle='rgba('+CFG.rgb+','+(a+.15)+')';x.fill()}})})(t0)})();
+
+// Rotating Text
+(function(){var ps=[].slice.call(document.querySelectorAll('.janela span'));if(!ps.length)return;var i=0;ps.forEach(function(p,k){p.style.transform=k?'translateY(110%)':'none'});if(reduzido)return;
+  setInterval(function(){var a=ps[i],b=ps[(i+1)%ps.length];i=(i+1)%ps.length;
+    if(window.gsap){gsap.to(a,{yPercent:-110,duration:.6,ease:'power3.inOut'});gsap.fromTo(b,{yPercent:110,y:0},{yPercent:0,duration:.6,ease:'power3.inOut'})}
+    else{a.style.transform='translateY(-110%)';b.style.transform='none'}},2200)})();
+
+// Click Spark
+addEventListener('click',function(e){if(reduzido)return;for(var k=0;k<8;k++){var s=document.createElement('i');s.className='faisca';s.style.left=e.clientX-3+'px';s.style.top=e.clientY-3+'px';document.body.appendChild(s);
+  var ang=k/8*6.283,d=26+(k%3)*8;(function(s){s.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:'translate('+Math.cos(ang)*d+'px,'+Math.sin(ang)*d+'px) scale(.2)',opacity:0}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=function(){s.remove()}})(s)}});
+
+// Magnet no botão final
+(function(){var b=document.getElementById('cta-final');if(!b||CELULAR||reduzido)return;b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.25+'px,'+(e.clientY-r.top-r.height/2)*.35+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})})();
+
+// topo encosta ao rolar; botão flutuante aparece depois do herói
+(function(){var topo=document.querySelector('.topo'),zap=document.querySelector('.zap'),heroi=document.querySelector('.heroi');
+  addEventListener('scroll',function(){topo.classList.toggle('solto',scrollY>40)},{passive:true});
+  new IntersectionObserver(function(en){zap.classList.toggle('oculto',en[0].isIntersecting)},{threshold:.2}).observe(heroi)})();
+
+if(window.gsap&&window.ScrollTrigger&&!reduzido){
+  gsap.registerPlugin(ScrollTrigger);
+  // abertura: o logo acende e a cortina sobe
+  var ab=gsap.timeline();
+  ab.fromTo('.abertura img',{autoAlpha:0,scale:.8,filter:'brightness(.4) blur(6px)'},{autoAlpha:1,scale:1,filter:'brightness(1) blur(0px)',duration:1,ease:'expo.out'})
+    .fromTo('.abertura .nome',{autoAlpha:0,y:14},{autoAlpha:1,y:0,duration:.5},'-=.5')
+    .to('.abertura img',{filter:'brightness(1.3)',duration:.25,yoyo:true,repeat:1,ease:'sine.inOut'})
+    .to('.abertura',{clipPath:'inset(0 0 100% 0)',duration:.8,ease:'expo.inOut'},'+=.1')
+    .set('.abertura',{display:'none'})
+    .from('.heroi h1 .linha>span',{yPercent:110,duration:1.1,stagger:.1,ease:'expo.out'},'-=.45')
+    .fromTo('.heroi .eyebrow',{autoAlpha:0,y:16},{autoAlpha:1,y:0,duration:.7},'-=.9')
+    .fromTo('.heroi .gira-palavra,.heroi .lead',{autoAlpha:0,y:20},{autoAlpha:1,y:0,duration:.8,stagger:.1,ease:'power3.out'},'-=.6')
+    .fromTo('.heroi .acoes',{autoAlpha:0},{autoAlpha:1,duration:.01},'-=.5')
+    .from('.heroi .acoes>*',{y:24,scale:.96,autoAlpha:0,duration:.8,stagger:.08,ease:'back.out(1.6)'},'<')
+    .fromTo('.heroi .chips',{autoAlpha:0,y:16},{autoAlpha:1,y:0,duration:.6},'-=.5')
+    .fromTo('.vitrine',{autoAlpha:0,y:60,clipPath:'inset(100% 0 0 0)'},{autoAlpha:1,y:0,clipPath:'inset(0% 0 0 0)',duration:1.2,ease:'expo.out',clearProps:'clipPath'},'-=1')
+    .from('.vitrine .flut',{scale:.6,autoAlpha:0,duration:.7,stagger:.12,ease:'back.out(1.8)'},'-=.5');
+  gsap.to('.f1',{y:-14,duration:2.6,ease:'sine.inOut',yoyo:true,repeat:-1});
+  gsap.to('.f2',{y:12,duration:3.1,ease:'sine.inOut',yoyo:true,repeat:-1});
+  gsap.to('.vitrine .arco img',{scale:1,ease:'none',scrollTrigger:{trigger:'.heroi',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.heroi .wrap',{yPercent:14,opacity:.25,ease:'none',scrollTrigger:{trigger:'.heroi',start:'top top',end:'bottom top',scrub:true}});
+  // faixa com Scroll Velocity
+  (function(){var f=document.getElementById('faixa');var x=0,vel=0,larg=f.scrollWidth/2;addEventListener('resize',function(){larg=f.scrollWidth/2});
+    ScrollTrigger.create({onUpdate:function(s){vel=gsap.utils.clamp(-8,8,s.getVelocity()/320)}});
+    gsap.ticker.add(function(t,dt){x-=(0.6+Math.abs(vel))*dt*.06;vel*=.92;if(-x>larg)x+=larg;f.style.transform='translate3d('+x+'px,0,0)'})})();
+  // títulos palavra por palavra (Split Text) + entradas por seção (Animated Content)
+  document.querySelectorAll('[data-palavras]').forEach(function(h){(function q(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return}var o=document.createElement('span');o.style.cssText='display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em';var i=document.createElement('span');i.className='pl';i.style.display='inline-block';i.textContent=p;o.appendChild(i);f.appendChild(o)});c.parentNode.replaceChild(f,c)}else if(c.nodeType===1)q(c)})})(h)});
+  document.querySelectorAll('[data-entra]').forEach(function(el){
+    if(el.hasAttribute('data-palavras')){gsap.set(el,{autoAlpha:1});gsap.from(el.querySelectorAll('.pl'),{yPercent:110,duration:1,stagger:.06,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 85%'}});return}
+    if(el.hasAttribute('data-escada')){gsap.set(el,{autoAlpha:1});gsap.from(el.children,{y:60,autoAlpha:0,rotationX:CELULAR?0:10,transformPerspective:900,duration:1,stagger:.12,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 82%'}});return}
+    gsap.fromTo(el,{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}})});
+  // galeria: fotos entram com leve giro (Bounce Cards)
+  gsap.utils.toArray('.mosaico figure').forEach(function(f,k){gsap.from(f,{y:70,rotate:(k%2?3:-3),autoAlpha:0,duration:1,ease:'expo.out',scrollTrigger:{trigger:f,start:'top 92%'}})});
+  // Count Up
+  document.querySelectorAll('[data-conta]').forEach(function(n){var o={v:0},dec=+(n.dataset.dec||0);gsap.to(o,{v:+n.dataset.conta,duration:1.6,ease:'power2.out',onUpdate:function(){n.textContent=o.v.toFixed(dec).replace('.',',')},scrollTrigger:{trigger:n,start:'top 85%'}})});
+  // CENA presa na rolagem: a cortina cobre, a etapa troca e a cortina sai
+  (function(){var et=[].slice.call(document.querySelectorAll('.etapa')),pts=[].slice.call(document.querySelectorAll('.visor .pontos i')),rot=document.getElementById('visor-txt');var atual=-1;
+    function marca(k){if(k===atual)return;atual=k;pts.forEach(function(p,j){p.classList.toggle('on',j===k)});rot.textContent=CFG.cena[k];gsap.fromTo(rot,{y:8,opacity:0},{y:0,opacity:1,duration:.3})}
+    marca(0);
+    var tl=gsap.timeline({scrollTrigger:{trigger:'#cena',start:'top top',end:'bottom bottom',scrub:.6,onUpdate:function(s){marca(Math.min(et.length-1,Math.floor(s.progress*et.length*.999)))}}});
+    tl.from(et[0].querySelectorAll('.conteudo>*'),{y:30,opacity:0,stagger:.04,duration:.25}).fromTo(et[0].querySelector('.arte img'),{scale:1.15},{scale:1,duration:.5},0).to({},{duration:.2});
+    for(var k=1;k<et.length;k++){tl.to('.cortina',{scaleY:1,transformOrigin:'bottom',duration:.2,ease:'power2.in'}).set(et[k-1],{opacity:0}).set(et[k],{opacity:1})
+      .to('.cortina',{scaleY:0,transformOrigin:'top',duration:.2,ease:'power2.out'}).from(et[k].querySelectorAll('.conteudo>*'),{y:30,opacity:0,stagger:.04,duration:.25},'-=.1')
+      .fromTo(et[k].querySelector('.arte img'),{scale:1.15},{scale:1,duration:.45},'<').to({},{duration:.2})}})();
+}else{
+  document.documentElement.classList.remove('anim');
+  document.querySelectorAll('[data-conta]').forEach(function(n){n.textContent=String(n.dataset.conta).replace('.',',')});
+  var v=document.getElementById('visor-txt');if(v)v.textContent=CFG.cena[0];
 }
 </script>
-
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script>
-(function(){
-  var raiz=document.documentElement;
-  function mostra(){raiz.classList.remove('ac')}
-  var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduz||!window.gsap||!window.ScrollTrigger){mostra();return}
-  gsap.registerPlugin(ScrollTrigger);
-  // Blur Text (React Bits) no título, palavra por palavra
-  gsap.from('h1 .palavra',{y:34,opacity:0,filter:'blur(9px)',duration:.8,stagger:.05,ease:'power3.out'});
-  // Animated Content (React Bits) na entrada de cada bloco
-  gsap.utils.toArray('.rv').forEach(function(el){
-    gsap.fromTo(el,{opacity:0,y:36},{opacity:1,y:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
-  });
-  // Count Up (React Bits)
-  document.querySelectorAll('[data-conta]').forEach(function(el){
-    var alvo=parseFloat(el.dataset.conta),dec=+(el.dataset.dec||0),o={v:0};
-    ScrollTrigger.create({trigger:el,start:'top 90%',once:true,onEnter:function(){gsap.to(o,{v:alvo,duration:1.4,ease:'power2.out',onUpdate:function(){el.textContent=o.v.toFixed(dec).replace('.',',')}})}});
-  });
-  mostra();
-  ScrollTrigger.refresh();
-})();
-</script>
-<script>setTimeout(function(){document.documentElement.classList.remove('ac')},2500)</script>
 
 </body>
 </html>
